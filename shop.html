@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bakery Shop</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <style>
+    .card:hover {
+      background-color: #fff8e1;
+      transition: 0.3s;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-warning">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">Family Bakery</a>
+      <a class="btn btn-outline-dark ms-auto" href="index.html">Home</a>
+    </div>
+  </nav>
+
+  <!-- Shop Title -->
+  <div class="container text-center my-5">
+    <h1>Shop Our Products</h1>
+    <p class="text-muted">Choose from our freshly baked items</p>
+  </div>
+
+  <!-- Products Section -->
+  <div class="container">
+    <div class="row g-4">
+
+      <!-- Product Card Template -->
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <img src="https://iili.io/FrK8tBs.jpg" alt="FrK8tBs.jpg"  class="card-img-top" alt="Bread">
+          <div class="card-body">
+            <h5 class="card-title">Fresh Bread</h5>
+            <p class="card-text">Crispy outside, soft inside. Baked daily.</p>
+            <button class="btn btn-primary addToCart">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <img src="https://iili.io/FrKNKB4.jpg" alt="FrKNKB4.jpg" class="card-img-top" alt="Cake">
+          <div class="card-body">
+            <h5 class="card-title">Chocolate Cake</h5>
+            <p class="card-text">Rich, moist and covered in chocolate cream.</p>
+            <button class="btn btn-primary addToCart">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <img src="https://iili.io/FrKnjCN.jpg" alt="FrKnjCN.jpg" class="card-img-top" alt="Cookies">
+          <div class="card-body">
+            <h5 class="card-title">Homemade Cookies</h5>
+            <p class="card-text">Soft, chewy and full of flavor!</p>
+            <button class="btn btn-primary addToCart">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Back Button -->
+  <div class="text-center my-5">
+    <button class="btn btn-secondary" onclick="goBack()">Back to Home</button>
+  </div>
+
+  <!-- JavaScript -->
+  <script>
+    // Add to cart alert
+    const buttons = document.querySelectorAll(".addToCart");
+    buttons.forEach(btn => {
+      btn.addEventListener("click", () => {
+        alert("Item added to cart!");
+      });
+    });
+
+    // Back to home
+    function goBack() {
+      location.href = "index.html";
+    }
+  </script>
+
+</body>
+</html>
+
